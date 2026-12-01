@@ -19,6 +19,7 @@ tinymist = "latest"
 marksman = "latest"
 biome = "latest"
 go = "latest"
+rust = "latest"
 
 [settings]
 [settings.python]
